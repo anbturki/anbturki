@@ -11,6 +11,7 @@ Today I design and deliver AI agent and voice AI systems, and publish a lot of w
 
 | Company | Role | What I did |
 |---|---|---|
+| **[Confera](https://confera.io)** | Solutions Architect, 2024 to now | Designed a voice AI platform for outbound calls and call analytics, and own its real-time voice system end to end |
 | **Bolt Consultancy** | Solutions Architect, 2025 to 2026 | Took over [R8 Accelerator](https://r8accelerator.com), the startup selection platform it runs for Dubai Holding, designed its replacement and carried the first cohort of 1,500+ applications to final selection |
 | **HelloCurve** | Co-Founder and CTO, 2023 to 2024 | A cloud phone system for businesses, backed by Antler |
 | **Friday Finance** | Senior Engineer, then Tech Lead, 2022 to 2023 | Payment cards, paid plans, then led the squad that connects customers' banks |
