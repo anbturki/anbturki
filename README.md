@@ -53,8 +53,8 @@ Today I design and deliver AI agent and voice AI systems, and publish a lot of w
 | Databases | [pgorchard](https://duraton.dev/pgorchard/) branches and backups, [pgvhost](https://duraton.dev/pgvhost/) one address for many databases |
 | Code | [durarun](https://duraton.dev/durarun/) workflows, [fnporch](https://duraton.dev/fnporch/) functions, [boxhatch](https://duraton.dev/boxhatch/) sandboxes, [shipnook](https://duraton.dev/shipnook/) deployments |
 | Users | [rowsignin](https://duraton.dev/rowsignin/) sign-in, [mailwicket](https://duraton.dev/mailwicket/) email, [pgbucket](https://duraton.dev/pgbucket/) files, [pgtally](https://duraton.dev/pgtally/) usage |
-| AI | [agentporch](https://duraton.dev/agentporch/) agents, [modelwicket](https://duraton.dev/modelwicket/) models |
-| Operations | [askseal](https://duraton.dev/askseal/) secrets, [fetchwarden](https://duraton.dev/fetchwarden/) safe requests, [rowhook](https://duraton.dev/rowhook/) webhooks, [faultlamp](https://github.com/anbturki/faultlamp) logs and failures |
+| AI | [agentporch](https://duraton.dev/agentporch/) agents, [modelwicket](https://duraton.dev/modelwicket/) models, [chatkiln](https://duraton.dev/chatkiln/) app builder with chat |
+| Operations | [askseal](https://duraton.dev/askseal/) secrets, [fetchwarden](https://duraton.dev/fetchwarden/) safe requests, [rowhook](https://duraton.dev/rowhook/) webhooks, [faultlamp](https://duraton.dev/faultlamp/) logs and failures, [panehatch](https://duraton.dev/panehatch/) admin page, [edgewicket](https://duraton.dev/edgewicket/) edge gateway |
 
 </details>
 
